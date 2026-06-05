@@ -1,0 +1,6 @@
+[2026-06-05T20:57:59.647Z] [INIT] Deep Copilot debug log started. file=c:\Users\Vaibhav Dhole\Downloads\Drum-kit-master\.deep-copilot\logs\session-2026-06-05T20-57-59-647Z.log
+[2026-06-05T20:57:59.647Z] [ACTIVATE] {"version":"0.43.1"}
+[2026-06-05T20:57:59.648Z] [PROVIDERS_LOADED] {"count":4,"ids":["anthropic","custom","deepseek","openai"]}
+[2026-06-05T20:57:59.649Z] [TERMINAL_MONITOR_STARTED] {}
+[2026-06-05T20:57:59.649Z] [STATUSBAR_REGISTERED] {"id":"deepseekAgent.statusBar"}
+[2026-06-05T20:57:59.662Z] [INLINE_COMPLETION_REGISTERED]
